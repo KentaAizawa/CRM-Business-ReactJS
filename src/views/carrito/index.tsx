@@ -1,5 +1,5 @@
 import Concepto from "../../components/carrito/concepto";
-import useCarrito from "../../hooks/useCarrito";
+import useCarrito from "../../ventas/carrito/hooks/useCarrito";
 import React, { useEffect } from "react";
 import CIcon from "@coreui/icons-react";
 import { cilSave } from "@coreui/icons";
